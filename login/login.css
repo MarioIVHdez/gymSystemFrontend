@@ -1,0 +1,128 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background-color: #f1f5f9;
+  color: #1e293b;
+  line-height: 1.45;
+}
+
+.vista-login {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px 16px;
+}
+
+.tarjeta-login {
+  width: 100%;
+  max-width: 390px;
+  background-color: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  padding: 26px 24px;
+}
+
+.etiqueta-gym {
+  display: inline-block;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #1d4ed8;
+  margin-bottom: 4px;
+}
+
+.tarjeta-login h1 {
+  margin: 0 0 4px;
+  font-size: 1.45rem;
+  color: #0f172a;
+}
+
+.subtexto {
+  margin: 0 0 20px;
+  font-size: 0.9rem;
+  color: #64748b;
+}
+
+.campo {
+  margin-bottom: 14px;
+}
+
+.campo label {
+  display: block;
+  margin-bottom: 5px;
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+.campo input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #94a3b8;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  color: #0f172a;
+  background-color: #ffffff;
+}
+
+.campo input:focus {
+  outline: 2px solid #93c5fd;
+  border-color: #1d4ed8;
+}
+
+.recordar {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin: 4px 0 18px;
+  font-size: 0.88rem;
+  color: #475569;
+  cursor: pointer;
+}
+
+.btn-enviar {
+  width: 100%;
+  padding: 11px 16px;
+  border: none;
+  border-radius: 6px;
+  background-color: #1d4ed8;
+  color: #ffffff;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-enviar:hover {
+  background-color: #1e40af;
+}
+
+.pie-login {
+  margin: 16px 0 0;
+  padding-top: 12px;
+  border-top: 1px solid #e2e8f0;
+  text-align: center;
+  font-size: 0.88rem;
+}
+
+.pie-login a {
+  color: #1d4ed8;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.pie-login a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+  .tarjeta-login {
+    padding: 20px 16px;
+  }
+
+  .campo input {
+    font-size: 16px;
+  }
+}

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GymSystem - Registro de socio</title>
+  <link rel="stylesheet" href="register.css">
+</head>
+<body>
+  <main class="vista-registro">
+    <section class="tarjeta-registro" aria-labelledby="titulo-registro">
+      <div class="encabezado-registro">
+        <span class="marca-gym">GymSystem</span>
+        <h1 id="titulo-registro">Registro de socio</h1>
+        <p>Alta inicial del socio y plan de membresía</p>
+      </div>
+
+      <form action="#" method="post" class="form-registro">
+        <div class="campo campo--ancho">
+          <label for="nombre">Nombre completo</label>
+          <input id="nombre" name="nombre" type="text" placeholder="Ej. Carla Mendoza Ruiz" required>
+        </div>
+
+        <div class="campo">
+          <label for="correo">Correo electrónico</label>
+          <input id="correo" name="correo" type="email" placeholder="carla.mendoza@correo.com" required>
+        </div>
+
+        <div class="campo">
+          <label for="telefono">Teléfono</label>
+          <input id="telefono" name="telefono" type="tel" placeholder="228 000 0000" required>
+        </div>
+
+        <div class="campo">
+          <label for="membresia">Membresía</label>
+          <select id="membresia" name="membresia" required>
+            <option value="">Selecciona un plan</option>
+            <option value="mensual">Mensual</option>
+            <option value="trimestral">Trimestral</option>
+            <option value="anual">Anual</option>
+          </select>
+        </div>
+
+        <div class="campo">
+          <label for="fecha-inicio">Fecha de inicio</label>
+          <input id="fecha-inicio" name="fecha_inicio" type="date" required>
+        </div>
+
+        <div class="campo campo--ancho">
+          <label for="observaciones">Observaciones (opcional)</label>
+          <textarea id="observaciones" name="observaciones" rows="3" placeholder="Notas generales o de ingreso..."></textarea>
+        </div>
+
+        <div class="acciones-registro campo--ancho">
+          <a href="../login/login.html" class="btn-secundario">Ir a login</a>
+          <button type="submit" class="btn-guardar">Registrar</button>
+        </div>
+      </form>
+
+      <p class="pie-registro">
+        <a href="../index.html">Volver al inicio</a>
+      </p>
+    </section>
+  </main>
+</body>
+</html>

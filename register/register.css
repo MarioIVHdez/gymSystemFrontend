@@ -1,0 +1,179 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background-color: #f1f5f9;
+  color: #1e293b;
+  line-height: 1.45;
+}
+
+.vista-registro {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 16px;
+}
+
+.tarjeta-registro {
+  width: 100%;
+  max-width: 600px;
+  background-color: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  padding: 24px;
+}
+
+.encabezado-registro {
+  margin-bottom: 18px;
+}
+
+.marca-gym {
+  display: inline-block;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #1d4ed8;
+  margin-bottom: 4px;
+}
+
+.encabezado-registro h1 {
+  margin: 0 0 4px;
+  font-size: 1.45rem;
+  color: #0f172a;
+}
+
+.encabezado-registro p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #64748b;
+}
+
+.form-registro {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px 16px;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+}
+
+.campo--ancho {
+  grid-column: 1 / -1;
+}
+
+.campo label {
+  margin-bottom: 5px;
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+.campo input,
+.campo select,
+.campo textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #94a3b8;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  font-family: inherit;
+  color: #0f172a;
+  background-color: #ffffff;
+}
+
+.campo textarea {
+  resize: vertical;
+}
+
+.campo input:focus,
+.campo select:focus,
+.campo textarea:focus {
+  outline: 2px solid #93c5fd;
+  border-color: #1d4ed8;
+}
+
+.acciones-registro {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 6px;
+}
+
+.btn-secundario,
+.btn-guardar {
+  padding: 10px 16px;
+  border-radius: 6px;
+  font-size: 0.94rem;
+  font-weight: 600;
+  text-decoration: none;
+  text-align: center;
+  cursor: pointer;
+}
+
+.btn-secundario {
+  background-color: #f8fafc;
+  color: #334155;
+  border: 1px solid #cbd5e1;
+}
+
+.btn-secundario:hover {
+  background-color: #e2e8f0;
+}
+
+.btn-guardar {
+  background-color: #1d4ed8;
+  color: #ffffff;
+  border: none;
+}
+
+.btn-guardar:hover {
+  background-color: #1e40af;
+}
+
+.pie-registro {
+  margin: 18px 0 0;
+  padding-top: 12px;
+  border-top: 1px solid #e2e8f0;
+  text-align: center;
+  font-size: 0.88rem;
+}
+
+.pie-registro a {
+  color: #1d4ed8;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.pie-registro a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+  .tarjeta-registro {
+    padding: 20px 16px;
+  }
+
+  .form-registro {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .campo input,
+  .campo select,
+  .campo textarea {
+    font-size: 16px;
+  }
+
+  .acciones-registro {
+    flex-direction: column-reverse;
+  }
+
+  .btn-secundario,
+  .btn-guardar {
+    width: 100%;
+  }
+}

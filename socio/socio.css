@@ -1,0 +1,174 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background-color: #f1f5f9;
+  color: #1e293b;
+  line-height: 1.45;
+}
+
+.vista-socio {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px 16px;
+}
+
+.pase-socio {
+  width: 100%;
+  max-width: 390px;
+  background-color: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 12px;
+  padding: 22px 20px;
+}
+
+.pase-cabecera {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.etiqueta-gym {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #1d4ed8;
+}
+
+/* Estados visuales de vigencia (activa, por-vencer, vencida) */
+.estado-vigencia {
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+
+.estado-vigencia--activa {
+  background-color: #dcfce7;
+  color: #166534;
+}
+
+.estado-vigencia--por-vencer {
+  background-color: #fef9c3;
+  color: #854d0e;
+}
+
+.estado-vigencia--vencida {
+  background-color: #fee2e2;
+  color: #991b1b;
+}
+
+.datos-socio h1 {
+  margin: 0;
+  font-size: 1.35rem;
+  color: #0f172a;
+}
+
+.folio-socio {
+  margin: 2px 0 18px;
+  font-size: 0.88rem;
+  color: #64748b;
+}
+
+.bloque-qr {
+  background-color: #f8fafc;
+  border: 1px dashed #94a3b8;
+  border-radius: 10px;
+  padding: 18px 14px;
+  text-align: center;
+  margin-bottom: 18px;
+}
+
+.qr-simulado {
+  width: 112px;
+  height: 112px;
+  margin: 0 auto 10px;
+  padding: 10px;
+  background-color: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+}
+
+.qr-simulado span {
+  background-color: #0f172a;
+  border-radius: 2px;
+}
+
+.qr-simulado span:nth-child(5) {
+  background-color: #1d4ed8;
+}
+
+.codigo-qr {
+  margin: 0 0 4px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.ayuda-qr {
+  margin: 0;
+  font-size: 0.82rem;
+  color: #64748b;
+}
+
+.resumen-plan {
+  margin: 0 0 16px;
+  border-top: 1px solid #e2e8f0;
+  border-bottom: 1px solid #e2e8f0;
+  padding: 10px 0;
+}
+
+.resumen-fila {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 4px 0;
+  font-size: 0.9rem;
+}
+
+.resumen-fila dt {
+  color: #64748b;
+}
+
+.resumen-fila dd {
+  margin: 0;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.enlaces-pase {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 0.88rem;
+}
+
+.enlaces-pase a {
+  color: #1d4ed8;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.enlaces-pase a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+  .pase-socio {
+    padding: 18px 16px;
+  }
+
+  .datos-socio h1 {
+    font-size: 1.25rem;
+  }
+}

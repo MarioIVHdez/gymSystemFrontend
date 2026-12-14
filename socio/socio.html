@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GymSystem - Pase de acceso del socio</title>
+  <link rel="stylesheet" href="socio.css">
+</head>
+<body>
+  <main class="vista-socio">
+    <section class="pase-socio" aria-labelledby="titulo-pase">
+      <div class="pase-cabecera">
+        <span class="etiqueta-gym">GymSystem</span>
+        <span class="estado-vigencia estado-vigencia--activa">Membresía activa</span>
+      </div>
+
+      <div class="datos-socio">
+        <h1 id="titulo-pase">Diego Morales Castro</h1>
+        <p class="folio-socio">ID Socio: GS-1048</p>
+      </div>
+
+      <!-- Espacio visual de ejemplo para el código QR en esta maqueta estática -->
+      <div class="bloque-qr" aria-label="Código QR de acceso">
+        <div class="qr-simulado" aria-hidden="true">
+          <span></span><span></span><span></span>
+          <span></span><span></span><span></span>
+          <span></span><span></span><span></span>
+        </div>
+        <p class="codigo-qr">QR: GS-1048-ACTIVO</p>
+        <p class="ayuda-qr">Muestra este código en recepción o en el lector de entrada</p>
+      </div>
+
+      <dl class="resumen-plan">
+        <div class="resumen-fila">
+          <dt>Plan</dt>
+          <dd>Mensualidad</dd>
+        </div>
+        <div class="resumen-fila">
+          <dt>Vigencia hasta</dt>
+          <dd>15 / 01 / 2027</dd>
+        </div>
+      </dl>
+
+      <div class="enlaces-pase">
+        <a href="../login/login.html">Cambiar sesión</a>
+        <a href="../../index.html">Inicio</a>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
